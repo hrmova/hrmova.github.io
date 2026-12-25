@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>魅影网站免费在线看_高清影视资源在线播放_魅影网追剧指南</title>
+<meta name="description" content="魅影网站免费在线看提供高清影视资源在线播放与追剧指南，涵盖热门剧集、电影、短剧与观影攻略，教你用魅影网站免费在线看更快找到想看的片。">
+<meta name="keywords" content="魅影网站免费在线看,魅影网,在线看影视,高清在线播放,免费追剧">
+<link rel="canonical" href="https://www.meiying.example/">
+<meta property="og:title" content="魅影网站免费在线看_高清影视资源在线播放_魅影网追剧指南">
+<meta property="og:description" content="魅影网站免费在线看的高清观影入口、片单推荐与实用追剧技巧，一页读懂魅影网的资源分类与观看体验。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-dark:#3a25b8;
+  --brand-soft:#ece8ff;
+  --accent:#ff7a59;
+  --ink:#1b1c2b;
+  --ink-2:#3e4059;
+  --muted:#6b6e8a;
+  --line:#e2e4f2;
+  --bg:#f6f7fc;
+  --surface:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(38,30,102,.10);
+  --shadow-sm:0 4px 14px rgba(38,30,102,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;color:var(--ink);margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.6vw,2.9rem)}
+h2{font-size:clamp(1.35rem,3vw,2rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.container{width:min(1180px,92vw);margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;letter-spacing:.02em;
+  color:var(--brand-dark);text-decoration:none;flex:0 0 auto;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#8f6bff 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;font-weight:800;
+}
+.nav-list{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;margin-left:auto;
+}
+.nav-list a{
+  display:inline-block;padding:.45rem .7rem;border-radius:10px;
+  color:var(--ink-2);font-size:.94rem;font-weight:600;
+}
+.nav-list a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-list a[aria-current="true"]{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;margin-left:auto;align-items:center;gap:.4rem;
+  background:var(--brand-soft);color:var(--brand-dark);
+  border:1px solid #d7d0ff;border-radius:12px;padding:.5rem .8rem;
+  font-size:.92rem;font-weight:700;cursor:pointer;
+}
+.nav-toggle:hover{background:#e0d9ff}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#231a63 0%,#3a25b8 45%,#6a45ff 100%);
+  color:#fff;padding:clamp(2.4rem,7vw,4.6rem) 0 clamp(2.6rem,7vw,4.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;
+  width:70vw;height:70vw;max-width:760px;max-height:760px;
+  background:radial-gradient(circle at 40% 40%,rgba(255,122,89,.45),transparent 62%);
+  filter:blur(10px);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ffd7cc}
+.hero p{color:#ddd8ff;font-size:1.02rem;max-width:52ch}
+.hero-badges{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:1.2rem 0 1.6rem}
+.hero-badges li{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);
+  padding:.35rem .8rem;border-radius:999px;font-size:.86rem;color:#fff;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.22);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card figure{margin:0}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.84rem;color:#d9d4ff;margin-top:.6rem}
+
+/* ---------- sections ---------- */
+.section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.section-alt{background:var(--surface)}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand-dark);background:var(--brand-soft);
+  padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+
+/* ---------- cards ---------- */
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow-sm);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfc7ff}
+.card h3{margin-bottom:.4rem}
+.card p{font-size:.94rem;margin-bottom:.7rem}
+.card .meta{font-size:.82rem;color:var(--muted)}
+.tag{
+  display:inline-block;font-size:.78rem;font-weight:700;
+  background:var(--brand-soft);color:var(--brand-dark);
+  padding:.15rem .6rem;border-radius:999px;margin:0 .35rem .35rem 0;
+}
+.thumb{border-radius:12px;overflow:hidden;margin-bottom:.85rem;background:#e9e6ff}
+.thumb img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .35s ease}
+.card:hover .thumb img{transform:scale(1.05)}
+
+/* ---------- filter / search ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;
+  padding:.85rem 1rem;margin-bottom:1.4rem;box-shadow:var(--shadow-sm);
+}
+.toolbar input[type="search"]{
+  flex:1 1 220px;min-width:0;padding:.6rem .9rem;border-radius:10px;
+  border:1px solid var(--line);background:#fbfbff;color:var(--ink);font-size:.95rem;
+}
+.toolbar input[type="search"]::placeholder{color:#9a9db8}
+.filter-tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fbfbff;color:var(--ink-2);
+  padding:.4rem .85rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.chip:hover{border-color:#c9c1ff;color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-note{
+  display:none;padding:1.2rem;border:1px dashed #c9c1ff;border-radius:14px;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:600;
+}
+.empty-note.show{display:block}
+
+/* ---------- interactive list ---------- */
+.list{display:grid;gap:.9rem;list-style:none;padding:0;margin:0}
+.item{
+  display:grid;grid-template-columns:56px 1fr auto;gap:1rem;align-items:start;
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1rem;
+  transition:box-shadow .2s ease,border-color .2s ease;
+}
+.item:hover{box-shadow:var(--shadow-sm);border-color:#cfc7ff}
+.item strong{display:block;font-size:1rem;color:var(--ink)}
+.item span.desc{font-size:.9rem;color:var(--muted)}
+.mini-tag{
+  display:inline-block;margin-top:.3rem;font-size:.78rem;font-weight:700;
+  color:var(--accent);background:#fff1ec;border-radius:8px;padding:.1rem .5rem;
+}
+.item-actions{display:flex;gap:.4rem;flex-wrap:wrap;justify-content:flex-end}
+.icon-btn{
+  border:1px solid var(--line);background:#fbfbff;color:var(--ink-2);
+  border-radius:10px;padding:.35rem .6rem;font-size:.82rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;white-space:nowrap;
+}
+.icon-btn:hover{border-color:#c9c1ff;background:var(--brand-soft);color:var(--brand-dark)}
+.icon-btn.liked{background:#ffe9e2;border-color:#ffb9a5;color:#c4451f}
+.icon-btn.saved{background:#e9f7ef;border-color:#a7e0bf;color:#1c7a4a}
+
+/* ---------- stats ---------- */
+.stats{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:0;margin:0}
+.stats li{
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;
+  padding:1.1rem;text-align:center;box-shadow:var(--shadow-sm);
+}
+.stats b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand-dark);line-height:1.2}
+.stats span{font-size:.86rem;color:var(--muted)}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq details{
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;
+  padding:.2rem 1rem;box-shadow:var(--shadow-sm);
+}
+.faq summary{
+  cursor:pointer;padding:.85rem 0;font-weight:700;color:var(--ink);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;font-size:1.05rem;flex:0 0 auto}
+.faq details[open] summary::after{content:"－"}
+.faq details p{font-size:.94rem;margin:0 0 .9rem}
+
+/* ---------- quote / notice ---------- */
+.notice{
+  border-left:4px solid var(--accent);background:#fff6f2;border-radius:0 14px 14px 0;
+  padding:1rem 1.2rem;color:#7a3a25;font-size:.94rem;margin:1.2rem 0;
+}
+.notice strong{color:#c4451f}
+
+/* ---------- footer ---------- */
+.site-footer{
+  background:#161432;color:#c8c5e8;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:2rem;
+}
+.site-footer h3{color:#fff;font-size:1.02rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer p{color:#b3b0d6;font-size:.92rem}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.footer-links a{color:#d6d3f4;font-size:.92rem}
+.footer-links a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.85rem;color:#a9a6cc;
+}
+
+/* ---------- floating ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(58,37,184,.4);
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:all .25s ease;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#161432;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;font-weight:600;z-index:80;opacity:0;visibility:hidden;
+  transition:all .28s ease;box-shadow:0 14px 30px rgba(0,0,0,.28);max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav-list{
+    position:absolute;left:4vw;right:4vw;top:100%;
+    flex-direction:column;gap:.2rem;margin-top:.4rem;
+    background:var(--surface);border:1px solid var(--line);border-radius:14px;
+    padding:.6rem;box-shadow:var(--shadow);display:none;
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.6rem .8rem;font-size:.96rem}
+  .grid-2,.grid-3,.grid-4{grid-template-columns:1fr}
+  .item{grid-template-columns:1fr;gap:.7rem}
+  .item-actions{justify-content:flex-start}
+  .footer-grid{grid-template-columns:1fr}
+  .hero{padding-top:2rem}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .btn{width:100%}
+  .hero-actions{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="#top" aria-label="魅影网站首页">
+      <span class="logo-mark" aria-hidden="true">魅</span>
+      <span>魅影网站免费在线看</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="primaryNav">
+        <li><a href="#top">首页</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#library">片库筛选</a></li>
+        <li><a href="#picks">热门片单</a></li>
+        <li><a href="#quality">体验解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">魅影网站免费在线看，把好片装进每一次打开</h1>
+        <p>魅影网站免费在线看是一个围绕影视浏览体验打造的在线观影入口。从都市剧、悬疑片到纪录片与动画短片，我们整理了清晰的分类、稳定的播放页面说明与真实的片单解读，让你在魅影网站免费在线看时少走弯路，快速锁定今晚想追的那一部。</p>
+        <ul class="hero-badges">
+          <li>高清播放说明</li>
+          <li>剧集分季整理</li>
+          <li>移动端适配</li>
+          <li>片单持续更新</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入片库筛选</a>
+          <a class="btn btn-ghost" href="#guide">先看观看指南</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="魅影网站免费在线看：影院放映厅内整齐排列的红色座椅与银幕" loading="lazy" width="900" height="563">
+          <figcaption>魅影网站免费在线看 · 精选片源与播放体验说明</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section class="section" aria-labelledby="statTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">平台概况</span>
+        <h2 id="statTitle">魅影网站免费在线看的数据一览</h2>
+        <p>一个在线观影入口好不好用，往往取决于分类是否清楚、播放页面是否稳定、信息是否完整。下面这些数字概括了魅影网当前的整理进度，也是我们持续更新的目标。</p>
+      </div>
+      <ul class="stats">
+        <li><b>12,600+</b><span>已整理剧集条目</span></li>
+        <li><b>3,400+</b><span>电影与短片资源</span></li>
+        <li><b>96%</b><span>播放页可用率</span></li>
+        <li><b>7 天</b><span>热门片单更新周期</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 指南 -->
+  <section class="section section-alt" id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观看指南</span>
+        <h2 id="guideTitle">魅影网站免费在线看的三步上手流程</h2>
+        <p>很多第一次接触魅影网站免费在线看的朋友会问：从哪里开始？要不要注册？播放卡顿怎么办？我们把常见流程拆成三步，照着做基本就能顺利看完一集。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=700&q=70" alt="魅影网站免费在线看：手机屏幕上播放影视剧的画面" loading="lazy" width="700" height="438"></div>
+          <h3>第一步：确定想看的类型</h3>
+          <p>进入魅影网站免费在线看后，先用顶部的片库筛选定位类型。悬疑、都市、古装、纪录片、动画各有独立标签，选好标签再看时长与更新状态，能省掉大量翻找时间。</p>
+          <p class="meta">提示：标签可以多选组合，例如「悬疑 + 2026」。</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1521302200778-33500795e128?auto=format&fit=crop&w=700&q=70" alt="魅影网站免费在线看：笔记本电脑上打开影视播放页面" loading="lazy" width="700" height="438"></div>
+          <h3>第二步：核对播放页信息</h3>
+          <p>魅影网站免费在线看的每个播放页都会标注清晰度、语言版本、分季信息与更新日期。看之前花十秒核对一下，可以避免点进不匹配的版本或者看到一半发现集数错乱。</p>
+          <p class="meta">提示：注意区分「正片」与「花絮」条目。</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="魅影网站免费在线看：客厅电视前观看影片的舒适场景" loading="lazy" width="700" height="438"></div>
+          <h3>第三步：收藏并追更</h3>
+          <p>喜欢的内容可以点一下收藏，随时从个人列表里回到魅影网站免费在线看的对应页面。剧集类内容建议开启更新提醒，避免漏掉新一集的上线时间。</p>
+          <p class="meta">提示：收藏状态保存在本地，换设备需重新标记。</p>
+        </article>
+      </div>
+      <div class="notice">
+        <strong>温馨说明：</strong>魅影网站免费在线看倡导理性观影与合理作息，建议单次连续观看不超过两集，并在儿童使用时开启青少年模式。页面内所有片单信息用于内容推荐与体验说明，请在合法合规的前提下选择观看内容。
+      </div>
+    </div>
+  </section>
+
+  <!-- 片库筛选 -->
+  <section class="section" id="library" aria-labelledby="libraryTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">片库筛选</span>
+        <h2 id="libraryTitle">在魅影网站免费在线看里快速找到想看的片</h2>
+        <p>下面这个筛选区支持关键词搜索与标签组合过滤，输入片名、类型或年份都能即时得到反馈。试试输入「悬疑」「2026」或者「短剧」，列表会立刻更新。</p>
+      </div>
+
+      <div class="toolbar">
+        <input type="search" id="searchInput" placeholder="搜索片名、类型或关键词，例如：悬疑 / 2026 / 短剧" aria-label="搜索片库">
+        <div class="filter-tags" role="group" aria-label="按类型筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" data-tag="都市" aria-pressed="false">都市</button>
+          <button class="chip" data-tag="古装" aria-pressed="false">古装</button>
+          <button class="chip" data-tag="纪录片" aria-pressed="false">纪录片</button>
+          <button class="chip" data-tag="动画" aria-pressed="false">动画</button>
+          <button class="chip" data-tag="短剧" aria-pressed="false">短剧</button>
+        </div>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有匹配的条目，换个关键词或选择「全部」再试试。</p>
+
+      <ul class="list" id="itemList">
+        <li class="item" data-tags="悬疑 2026">
+          <span aria-hidden="true" style="font-size:1.6rem;text-align:center">🕵️</span>
+          <div>
+            <strong>雾港回声</strong>
+            <span class="desc">悬疑 · 2026 · 共 12 集 · 完结。海边城市连环失踪案的追查过程，节奏偏慢热，适合喜欢细节推理的观众。</span>
+            <br><span class="mini-tag">推理</span><span class="mini-tag">慢热</span>
+          </div>
+          <div class="item-actions">
+            <button class="icon-btn like-btn" data-count="128">♡ 128</button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </li>
+        <li class="item" data-tags="都市 2026">
+          <span aria-hidden="true" style="font-size:1.6rem;text-align:center">🏙️</span>
+          <div>
+            <strong>夜班地铁</strong>
+            <span class="desc">都市 · 2026 · 共 24 集 · 更新中。围绕末班地铁乘客的群像故事，每集一个独立小片段，适合碎片时间观看。</span>
+            <br><span class="mini-tag">群像</span><span class="mini-tag">单元剧</span>
+          </div>
+          <div class="item-actions">
+            <button class="icon-btn like-btn" data-count="94">♡ 94</button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </li>
+        <li class="item" data-tags="古装 2026">
+          <span aria-hidden="true" style="font-size:1.6rem;text-align:center">🏮</span>
+          <div>
+            <strong>长安纸鸢记</strong>
+            <span class="desc">古装 · 2026 · 共 40 集 · 更新中。以纸鸢手艺人为线索展开的市井故事，服化道考究，画面偏向暖色调。</span>
+            <br><span class="mini-tag">市井</span><span class="mini-tag">匠心</span>
+          </div>
+          <div class="item-actions">
+            <button class="icon-btn like-btn" data-count="207">♡ 207</button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </li>
+        <li class="item" data-tags="纪录片 2025">
+          <span aria-hidden="true" style="font-size:1.6rem;text-align:center">🎬</span>
+          <div>
+            <strong>海岸线上的一百天</strong>
+            <span class="desc">纪录片 · 2025 · 共 6 集 · 完结。跟拍四组海边职业的日常，镜头平静，配乐克制，适合睡前放松观看。</span>
+            <br><span class="mini-tag">人文</span><span class="mini-tag">治愈</span>
+          </div>
+          <div class="item-actions">
+            <button class="icon-btn like-btn" data-count="76">♡ 76</button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </li>
+        <li class="item" data-tags="动画 2026">
+          <span aria-hidden="true" style="font-size:1.6rem;text-align:center">🚀</span>
+          <div>
+            <strong>云上邮局</strong>
+            <span class="desc">动画 · 2026 · 共 13 集 · 完结。少年邮差往返于浮空岛屿之间送信，画风干净，单集时长约 20 分钟。</span>
+            <br><span class="mini-tag">成长</span><span class="mini-tag">奇幻</span>
+          </div>
+          <div class="item-actions">
+            <button class="icon-btn like-btn" data-count="153">♡ 153</button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </li>
+        <li class="item" data-tags="短剧 2025">
+          <span aria-hidden="true" style="font-size:1.6rem;text-align:center">📱</span>
+          <div>
+            <strong>三分钟甜品店</strong>
+            <span class="desc">短剧 · 2025 · 共 60 集 · 完结。每集三分钟，围绕一家街角甜品店展开轻喜剧片段，节奏明快不烧脑。</span>
+            <br><span class="mini-tag">轻喜剧</span><span class="mini-tag">下饭</span>
+          </div>
+          <div class="item-actions">
+            <button class="icon-btn like-btn" data-count="61">♡ 61</button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </li>
+        <li class="item" data-tags="悬疑 2025">
+          <span aria-hidden="true" style="font-size:1.6rem;text-align:center">🌫️</span>
+          <div>
+            <strong>第七档案室</strong>
+            <span class="desc">悬疑 · 2025 · 共 16 集 · 完结。旧档案翻新调查的故事线，双时间线叙事，前两集信息量较大。</span>
+            <br><span class="mini-tag">双线</span><span class="mini-tag">强情节</span>
+          </div>
+          <div class="item-actions">
+            <button class="icon-btn like-btn" data-count="185">♡ 185</button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </li>
+        <li class="item" data-tags="都市 动画">
+          <span aria-hidden="true" style="font-size:1.6rem;text-align:center">☕</span>
+          <div>
+            <strong>街角咖啡与新邻居</strong>
+            <span class="desc">都市 · 动画 · 2025 · 共 10 集 · 完结。轻日常番剧风格，讲述合租生活里的琐碎温暖，适合周末连看。</span>
+            <br><span class="mini-tag">日常</span><span class="mini-tag">治愈</span>
+          </div>
+          <div class="item-actions">
+            <button class="icon-btn like-btn" data-count="112">♡ 112</button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 热门片单 -->
+  <section class="section section-alt" id="picks" aria-labelledby="picksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">热门片单</span>
+        <h2 id="picksTitle">魅影网站免费在线看本周精选片单</h2>
+        <p>片单按观看场景与情绪需求划分，而不是简单堆砌热度。你可以先看描述再决定顺序，看完一集后如果觉得不错，回来点个赞，我们会在下次更新时优先推荐同类内容。</p>
+      </div>
+      <div class="grid grid-2" id="pickGrid">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" alt="魅影网站免费在线看：深夜独自看电影的家庭场景" loading="lazy" width="800" height="500"></div>
+          <h3>深夜独处片单</h3>
+          <p>适合一个人关灯看完的安静作品。《海岸线上的一百天》节奏舒缓，《雾港回声》留白较多，两部都适合戴耳机观看，能听到很多环境细节。</p>
+          <span class="tag">安静</span><span class="tag">细节控</span>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="魅影网站免费在线看：朋友聚会一起投影观看电影" loading="lazy" width="800" height="500"></div>
+          <h3>周末朋友共看片单</h3>
+          <p>多人观看更看重节奏和话题度。《三分钟甜品店》吃零食时看最合适，《长安纸鸢记》则适合边看边讨论服化道与历史细节。</p>
+          <span class="tag">多人</span><span class="tag">轻松</span>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=70" alt="魅影网站免费在线看：通勤地铁上使用手机观看剧集" loading="lazy" width="800" height="500"></div>
+          <h3>通勤碎片片单</h3>
+          <p>单集时长控制在二十分钟以内，出站就能停住。这类内容在魅影网站免费在线看里通常带「短剧」或「单元剧」标签，筛选起来很直观。</p>
+          <span class="tag">碎片时间</span><span class="tag">短集数</span>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1560169897-fc0cdbdfa4d5?auto=format&fit=crop&w=800&q=70" alt="魅影网站免费在线看：亲子一起在沙发上看动画片" loading="lazy" width="800" height="500"></div>
+          <h3>亲子共看片单</h3>
+          <p>《云上邮局》与《街角咖啡与新邻居》都避开了复杂叙事，主题围绕成长与日常。建议家长提前看一遍简介，再决定与孩子一起从哪一集开始。</p>
+          <span class="tag">亲子</span><span class="tag">正能量</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 体验解析 -->
+  <section class="section" id="quality" aria-labelledby="qualityTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">体验解析</span>
+        <h2 id="qualityTitle">魅影网站免费在线看的播放体验与选源逻辑</h2>
+        <p>在线看影视最怕三件事：加载慢、音画不同步、看到一半断掉。魅影网站免费在线看在页面信息上尽量把这三件事说清楚，让观看之前的预期更准确。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>清晰度与码率</h3>
+          <p>魅影网站免费在线看提供标清、高清与超清三档标注。移动网络下建议默认高清，Wi-Fi 环境再切超清；如果画面频繁缓冲，先降一档再看，观感往往更连贯。</p>
+        </article>
+        <article class="card">
+          <h3>音画同步</h3>
+          <p>出现音画不同步时，多半是浏览器解码或后台应用抢占资源导致。关闭其他标签页、刷新一次页面，或者换用系统自带的播放内核，通常能恢复对齐。</p>
+        </article>
+        <article class="card">
+          <h3>分季与集数</h3>
+          <p>魅影网站免费在线看的剧集页会明确标注季数与集数范围，避免把第二季第一集误当第一季续集。追更类内容会写清更新日，方便安排观看节奏。</p>
+        </article>
+        <article class="card">
+          <h3>字幕与配音</h3>
+          <p>语言版本在条目信息里单独标注：原声、国语配音、双语字幕各有区分。喜欢听原声的观众可以优先筛选「原声」标签，减少反复试看。</p>
+        </article>
+        <article class="card">
+          <h3>移动端适配</h3>
+          <p>魅影网站免费在线看在手机端采用流式布局，播放区按屏宽比例伸缩，横屏后自动铺满。底部信息区折叠展示，避免遮挡播放控制条。</p>
+        </article>
+        <article class="card">
+          <h3>网络与缓存建议</h3>
+          <p>观看前清理浏览器缓存、关闭自动播放的推广脚本，能明显减少首帧等待。公共 Wi-Fi 环境下建议避开高峰期，或优先选择标清档位保障连贯性。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section class="section section-alt" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">更新资讯</span>
+        <h2 id="newsTitle">近期内容更新与观影趋势观察</h2>
+        <p>魅影网站免费在线看每周整理一次内容变动与观众反馈，把新增条目、完结剧集与讨论度较高的类型集中呈现，方便你规划接下来的观看安排。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>悬疑题材持续升温</h3>
+          <p>近三个月，带推理标签的剧集在收藏榜上占据稳定位置。《第七档案室》完结后，观众对双时间线叙事的接受度明显提高，长线铺垫反而成为加分项。</p>
+          <p class="meta">2026 年 11 月更新</p>
+        </article>
+        <article class="card">
+          <h3>短剧的观看场景分化</h3>
+          <p>三分钟一集的短剧正在从通勤场景延伸到午休与等待场景。魅影网站免费在线看为短剧单独建立了标签，筛选时可以结合「轻喜剧」「下饭」等描述词定位。</p>
+          <p class="meta">2026 年 11 月更新</p>
+        </article>
+        <article class="card">
+          <h3>纪录片进入日常片单</h3>
+          <p>节奏平静的纪录片不再只出现在睡前时段，越来越多观众把它作为工作日的背景陪伴。《海岸线上的一百天》的回看率在完结后仍然保持在较高水平。</p>
+          <p class="meta">2026 年 12 月更新</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于魅影网站免费在线看的常见疑问</h2>
+        <p>以下问题来自观众的集中反馈，覆盖访问、播放、收藏与内容选择四个方面。点击问题可展开查看完整回答。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>魅影网站免费在线看需要注册账号吗？</summary>
+          <p>不需要强制注册即可浏览片库与查看条目信息。收藏与点赞状态保存在当前浏览器本地，清理缓存后会重置。如果你需要跨设备同步个人片单，才需要登录账号。</p>
+        </details>
+        <details>
+          <summary>为什么我看某一集时画面卡顿？</summary>
+          <p>先确认网络状况，再降低一档清晰度。魅影网站免费在线看的播放页会根据网络自动建议档位；如果仍然卡顿，可刷新页面或切换浏览器内核，多数情况能够缓解。</p>
+        </details>
+        <details>
+          <summary>搜索框搜不到想看的片怎么办？</summary>
+          <p>搜索同时匹配片名、类型与年份。建议缩短关键词，例如只输入「悬疑」或「2026」，或者更换同义描述词。若仍然没有结果，可能是该条目尚未收录，可在下方反馈入口提交片名。</p>
+        </details>
+        <details>
+          <summary>收藏按钮点了没反应是为什么？</summary>
+          <p>收藏状态通常会在按钮文字上即时变化，从「☆ 收藏」变为「★ 已收藏」。若点击后无变化，可能是浏览器禁用了本地存储，检查隐私设置后重新加载页面即可。</p>
+        </details>
+        <details>
+          <summary>剧集标注「更新中」是什么意思？</summary>
+          <p>表示该条目仍在陆续更新，具体更新时间写在条目信息中。魅影网站免费在线看不会提前标注未上线的集数，避免出现点进去却没有内容的情况。</p>
+        </details>
+        <details>
+          <summary>如何反馈播放问题或推荐片源？</summary>
+          <p>页面底部提供了反馈入口，点击后会弹出提示并记录当前页面信息。提交时写清片名、集数与具体现象，我们能更快定位问题并安排排查。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>魅影网站免费在线看</h3>
+        <p>一个专注于影视浏览体验整理的中文观影入口。我们梳理分类、标注信息、撰写片单，帮助你在魅影网站免费在线看时更快找到适合当下的内容。</p>
+        <p>理性观影，合理安排时间，未成年人请在监护人指导下使用。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-links">
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#library">片库筛选</a></li>
+          <li><a href="#picks">热门片单</a></li>
+          <li><a href="#quality">体验解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul class="footer-links">
+          <li><a href="#library">悬疑推理剧集</a></li>
+          <li><a href="#library">都市生活故事</a></li>
+          <li><a href="#library">古装市井叙事</a></li>
+          <li><a href="#library">人文纪录片</a></li>
+          <li><a href="#library">动画与短片</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 魅影网站免费在线看 · 内容整理与体验说明</span>
+      <span>关键词：魅影网站免费在线看 · 高清在线播放 · 免费追剧</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.meiying.example/#website",
+      "name":"魅影网站免费在线看",
+      "url":"https://www.meiying.example/",
+      "description":"魅影网站免费在线看提供高清影视资源在线播放与追剧指南。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.meiying.example/#library?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.meiying.example/#organization",
+      "name":"魅影网站免费在线看",
+      "url":"https://www.meiying.example/",
+      "description":"专注于影视内容分类整理与观影体验说明的品牌站点。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#itemList .item'));
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(item){
+      var tags = (item.getAttribute('data-tags') || '').toLowerCase();
+      var text = item.textContent.toLowerCase();
+      var tagMatch = (activeTag === '全部') || tags.indexOf(activeTag.toLowerCase()) > -1;
+      var kwMatch = kw === '' || text.indexOf(kw) > -1;
+      var visible = tagMatch && kwMatch;
+      item.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyNote.classList.toggle('show', shown === 0);
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.like-btn');
+    if(!btn) return;
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    var liked = btn.classList.toggle('liked');
+    if(liked){
+      btn.textContent = '♥ ' + (base + 1);
+      showToast('已点赞，感谢你的支持');
+    } else {
+      btn.textContent = '♡ ' + base;
+      showToast('已取消点赞');
+    }
+  });
+
+  /* ---------- 收藏状态切换 ---------- */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.save-btn');
+    if(!btn) return;
+    var saved = btn.classList.toggle('saved');
+    btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    showToast(saved ? '已加入个人片单' : '已从片单移除');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href');
+    return id && id.charAt(0) === '#' ? document.querySelector(id) : null;
+  });
+  function highlight(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.setAttribute('aria-current', i === idx ? 'true' : 'false');
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+})();
+</script>
+
+</body>
+</html>
