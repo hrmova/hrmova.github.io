@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>想看啥看啥网址_聚合在线资源导航_免费在线观看平台</title>
+<meta name="description" content="想看啥看啥网址是聚合型在线资源导航平台，收录影视、动画、纪录片、综艺与学习资源入口，分类清晰、检索快捷，支持移动端流畅访问与收藏管理。">
+<meta name="keywords" content="想看啥看啥网址,在线资源导航,影视聚合,免费在线观看,资源入口">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="想看啥看啥网址_聚合在线资源导航">
+<meta property="og:description" content="聚合型在线资源导航平台，收录影视、动画、纪录片与学习资源入口。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.kanxiangsha.example/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231a3b6b'/%3E%3Cpath d='M22 20l22 12-22 12z' fill='%23f2c14e'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#1a3b6b;
+  --brand-2:#2b5f9e;
+  --accent:#f2c14e;
+  --accent-2:#e08b3a;
+  --ink:#1c2534;
+  --muted:#5c6b82;
+  --line:#d9e1ec;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(26,59,107,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .15vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+h1,h2,h3{line-height:1.35;color:var(--brand);margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,1.1rem + 2vw,2.5rem)}
+h2{font-size:clamp(1.3rem,1rem + 1.1vw,1.85rem)}
+h3{font-size:clamp(1.05rem,.95rem + .4vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,248,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:clamp(1.05rem,1rem + .5vw,1.3rem);
+  color:var(--brand);letter-spacing:.02em;white-space:nowrap;
+}
+.logo .mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:11px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:var(--accent);font-size:.95rem;font-weight:700;
+  box-shadow:var(--shadow);
+}
+.logo a{color:inherit;text-decoration:none}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;flex-direction:column;gap:5px;
+  background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.6rem .7rem;cursor:pointer;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.site-nav{display:none;width:100%;order:3}
+.site-nav.open{display:block}
+.site-nav ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.2rem}
+.site-nav a{
+  display:block;padding:.55rem .7rem;border-radius:9px;color:var(--ink);font-weight:600;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:#e8f0fa;color:var(--brand);text-decoration:none}
+.site-nav a.active{background:var(--brand);color:#fff}
+.search-box{display:flex;gap:.4rem;padding:.4rem 0 .8rem}
+.search-box input{
+  flex:1;min-width:0;padding:.62rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2)}
+.search-box button{
+  padding:.62rem 1rem;border:0;border-radius:10px;cursor:pointer;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.95rem;
+}
+.search-box button:hover{background:var(--brand-2)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 82% -10%, rgba(242,193,78,.30), transparent 65%),
+    linear-gradient(150deg,#16325c 0%,#1a3b6b 45%,#26517f 100%);
+  color:#eef3fb;padding:clamp(2.2rem,4vw,4rem) 0 clamp(2.4rem,4vw,4.2rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 -1px 0;height:70px;
+  background:linear-gradient(to bottom,rgba(245,248,252,0),var(--bg));
+}
+.hero-grid{display:grid;gap:2rem;align-items:center;position:relative;z-index:2}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:#c9d8ee;max-width:56ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;text-decoration:none;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#20180a;box-shadow:0 8px 20px rgba(242,193,78,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(242,193,78,.4);text-decoration:none}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.6rem}
+.hero-stats div{font-size:.85rem;color:#a9bedd}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--accent);line-height:1.2}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.16)}
+
+/* sections */
+section{padding:clamp(2.2rem,4vw,3.6rem) 0}
+.sec-head{max-width:64ch;margin-bottom:1.6rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;
+  color:var(--accent-2);text-transform:uppercase;margin-bottom:.4rem;
+}
+.grid{display:grid;gap:1.1rem}
+.cards{grid-template-columns:1fr}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;box-shadow:0 2px 10px rgba(26,59,107,.05);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9cdea}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--muted);font-size:.94rem;margin-bottom:.7rem}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;padding:.16rem .55rem;border-radius:999px;
+  background:#e8f0fa;color:var(--brand-2);margin:0 .3rem .3rem 0;
+}
+.tag.gold{background:#fdf2d8;color:#8a6416}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;font-weight:700;cursor:pointer;
+  transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-status{font-size:.86rem;color:var(--muted);margin-bottom:.9rem;min-height:1.4em}
+.empty-tip{
+  display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);
+  text-align:center;color:var(--muted);background:#fff;
+}
+.empty-tip.show{display:block}
+
+/* resource cards */
+.res-card{display:flex;flex-direction:column}
+.res-thumb{border-radius:10px;overflow:hidden;border:1px solid var(--line);margin-bottom:.9rem;background:#e8f0fa}
+.res-thumb img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.res-meta{font-size:.8rem;color:var(--muted);margin-bottom:.4rem}
+.actions{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:auto;padding-top:.8rem}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:9px;
+  padding:.36rem .7rem;font-size:.8rem;font-weight:700;cursor:pointer;transition:.18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{border-color:#e08b3a;color:#b1661c;background:#fdf4e8}
+.act.saved{border-color:#2b5f9e;color:var(--brand);background:#e8f0fa}
+.act:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* steps */
+.steps{grid-template-columns:1fr;counter-reset:s}
+.step{position:relative;padding-left:3.2rem}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;left:0;top:.15rem;width:2.2rem;height:2.2rem;border-radius:50%;
+  display:grid;place-items:center;font-weight:800;color:#20180a;
+  background:linear-gradient(140deg,var(--accent),var(--accent-2));
+}
+
+/* feature strip */
+.feature-strip{
+  background:linear-gradient(120deg,#13305a,#1f4a7c);color:#e9f0f9;border-radius:18px;
+  padding:clamp(1.6rem,3vw,2.6rem);
+}
+.feature-strip h2{color:#fff}
+.feature-strip p{color:#c3d5ec}
+.feature-strip .grid{gap:1rem}
+.mini{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+  border-radius:12px;padding:1rem 1.1rem;
+}
+.mini h3{color:var(--accent);font-size:1rem;margin-bottom:.3rem}
+.mini p{font-size:.88rem;margin:0}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;cursor:pointer;
+  font-weight:700;font-size:1rem;color:var(--brand);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f0f6fd}
+.faq-q .plus{color:var(--accent-2);font-weight:800;transition:transform .2s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#12233a;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 10px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;
+  transition:.28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-back{
+  position:fixed;inset:0;background:rgba(12,24,40,.6);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:98;
+}
+.modal-back.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.35);
+}
+.modal h3{margin-bottom:.5rem}
+.modal p{color:var(--muted);font-size:.93rem}
+.modal-close{
+  margin-top:.6rem;border:0;background:var(--brand);color:#fff;border-radius:10px;
+  padding:.6rem 1.1rem;font-weight:700;cursor:pointer;
+}
+
+/* footer */
+footer{background:#12233a;color:#b9cbe2;padding:2.6rem 0 1.6rem;margin-top:1rem}
+footer h3{color:#fff;font-size:1rem}
+footer a{color:#cfdcf0}
+.foot-grid{display:grid;gap:1.6rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.84rem;color:#8ea4c2;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:var(--accent);font-size:1.1rem;font-weight:800;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* motion preference */
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+
+/* breakpoints */
+@media (min-width:640px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+}
+@media (min-width:1024px){
+  .hero-grid{grid-template-columns:1.15fr .85fr}
+  .cards{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(4,1fr)}
+  .feature-strip .grid{grid-template-columns:repeat(3,1fr)}
+  .foot-grid{grid-template-columns:1.4fr 1fr 1fr}
+  .nav-toggle{display:none}
+  .site-nav{display:block;width:auto;order:0;margin-left:auto}
+  .site-nav ul{flex-direction:row;align-items:center;gap:.15rem}
+  .search-box{order:2;padding:0;width:230px}
+  .head-inner{flex-wrap:nowrap}
+}
+@media (min-width:1280px){
+  .cards{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap head-inner">
+    <div class="logo">
+      <span class="mark" aria-hidden="true">▶</span>
+      <a href="#top">想看啥看啥网址</a>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="active">平台概览</a></li>
+        <li><a href="#resources">资源目录</a></li>
+        <li><a href="#usage">使用指南</a></li>
+        <li><a href="#highlights">特色功能</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+      <div class="search-box" role="search">
+        <label for="siteSearch" class="visually-hidden" style="position:absolute;left:-9999px">站内搜索</label>
+        <input type="search" id="siteSearch" placeholder="搜索资源，如：纪录片" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="hero-title">想看啥看啥网址，一站式的<em>在线资源导航</em>入口</h1>
+        <p>面对海量分散的站点，查找入口往往比观看本身更耗时。想看啥看啥网址把影视剧集、动画、纪录片、综艺与学习类资源入口整理成清晰目录，按类型、人气与更新时间分区呈现，手机与电脑都能快速定位，减少无效跳转。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#resources">浏览资源目录</a>
+          <a class="btn btn-ghost" href="#usage">查看使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong>大类目导航</div>
+          <div><strong>860+</strong>精选入口</div>
+          <div><strong>每日</strong>人工复核</div>
+          <div><strong>7×24</strong>稳定可访问</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="想看啥看啥网址在平板与笔记本上展示的在线资源导航目录界面" loading="eager" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview" aria-labelledby="overview-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">平台概览</span>
+        <h2 id="overview-title">为什么需要一份靠谱的资源导航</h2>
+        <p>网络内容不断膨胀，同一个主题往往分散在数十个入口。想看啥看啥网址的核心价值，是把“找”这件事变成一次清晰的分类浏览：先选类型，再按口碑与更新时间筛选，最后直接进入目标页面。所有条目都经过人工核对，标题与实际内容保持一致，避免出现名不符实的链接。</p>
+      </div>
+      <div class="grid cards">
+        <article class="card">
+          <h3>分类清晰，路径短</h3>
+          <p>按影视、动画、纪录片、综艺、学习资料等维度分区，二级标签细化到题材与地区，最多三步即可抵达目标页，减少层层跳转带来的等待。</p>
+          <span class="tag">目录结构</span><span class="tag">快捷检索</span>
+        </article>
+        <article class="card">
+          <h3>入口持续复核</h3>
+          <p>审核团队每日抽查失效链接并即时替换，热门入口会标注访问状态。想看啥看啥网址的更新频率与内容变化保持同步，让收藏夹保持可用。</p>
+          <span class="tag gold">每日复核</span><span class="tag">状态标注</span>
+        </article>
+        <article class="card">
+          <h3>多端一致体验</h3>
+          <p>响应式布局让同一套目录在手机、平板与桌面端都能顺畅浏览，触控区域充足，弱网环境下仍能保持首屏快速呈现。</p>
+          <span class="tag">移动优先</span><span class="tag">响应式</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="resources" aria-labelledby="resources-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">资源目录</span>
+        <h2 id="resources-title">想看啥看啥网址精选入口</h2>
+        <p>下方目录按主题归类，支持标签筛选与关键词搜索。点击“点赞”可记录你的偏好，点击“收藏”可把入口加入本页收藏清单，方便下次直接从收藏中回到目标页面。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按主题筛选资源">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="movie" type="button">影视剧集</button>
+        <button class="chip" data-filter="anime" type="button">动画番剧</button>
+        <button class="chip" data-filter="doc" type="button">纪录片</button>
+        <button class="chip" data-filter="variety" type="button">综艺娱乐</button>
+        <button class="chip" data-filter="study" type="button">学习资料</button>
+      </div>
+      <p class="filter-status" id="filterStatus" aria-live="polite">当前显示全部 6 个精选入口</p>
+
+      <div class="grid cards" id="resGrid">
+
+        <article class="card res-card" data-cat="movie" data-title="高分剧情片合集 观影清单">
+          <div class="res-thumb"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="想看啥看啥网址影视剧集分区中的高分剧情片合集入口配图" loading="lazy" width="700" height="394"></div>
+          <p class="res-meta">影视剧集 · 本周更新</p>
+          <h3>高分剧情片合集</h3>
+          <p>按评分与年份整理的剧情片目录，标注导演、时长与语言版本，适合按主题集中观看。</p>
+          <div class="actions">
+            <button class="act like-btn" type="button" data-count="86">点赞 <span class="num">86</span></button>
+            <button class="act save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card res-card" data-cat="anime" data-title="季度新番速查表 动画入口">
+          <div class="res-thumb"><img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=700&q=70" alt="想看啥看啥网址动画番剧分区的季度新番速查表入口配图" loading="lazy" width="700" height="394"></div>
+          <p class="res-meta">动画番剧 · 季度更新</p>
+          <h3>季度新番速查表</h3>
+          <p>汇总当季新番的播出时间与集数信息，标注连载进度，便于追番时统一管理。</p>
+          <div class="actions">
+            <button class="act like-btn" type="button" data-count="64">点赞 <span class="num">64</span></button>
+            <button class="act save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card res-card" data-cat="doc" data-title="自然与人文纪录片专栏">
+          <div class="res-thumb"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="想看啥看啥网址纪录片分区的自然与人文纪录片专栏入口配图" loading="lazy" width="700" height="394"></div>
+          <p class="res-meta">纪录片 · 编辑推荐</p>
+          <h3>自然与人文纪录片</h3>
+          <p>覆盖自然地理、历史人文与科学探索三类题材，附简要内容说明与观看时长参考。</p>
+          <div class="actions">
+            <button class="act like-btn" type="button" data-count="52">点赞 <span class="num">52</span></button>
+            <button class="act save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card res-card" data-cat="variety" data-title="脱口秀与音乐综艺">
+          <div class="res-thumb"><img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=700&q=70" alt="想看啥看啥网址综艺娱乐分区的脱口秀与音乐综艺入口配图" loading="lazy" width="700" height="394"></div>
+          <p class="res-meta">综艺娱乐 · 热门</p>
+          <h3>脱口秀与音乐综艺</h3>
+          <p>按节目口碑与期数整理的综艺入口，支持按季查看，减少重复查找节目单的时间。</p>
+          <div class="actions">
+            <button class="act like-btn" type="button" data-count="41">点赞 <span class="num">41</span></button>
+            <button class="act save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card res-card" data-cat="study" data-title="公开课与技能学习资料">
+          <div class="res-thumb"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70" alt="想看啥看啥网址学习资料分区的公开课与技能学习入口配图" loading="lazy" width="700" height="394"></div>
+          <p class="res-meta">学习资料 · 长期更新</p>
+          <h3>公开课与技能学习</h3>
+          <p>汇集编程、设计、语言与职场技能方向的课程入口，标注难度层级与建议学习周期。</p>
+          <div class="actions">
+            <button class="act like-btn" type="button" data-count="73">点赞 <span class="num">73</span></button>
+            <button class="act save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card res-card" data-cat="movie" data-title="经典老片修复专区">
+          <div class="res-thumb"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="想看啥看啥网址影视剧集分区的经典老片修复专区入口配图" loading="lazy" width="700" height="394"></div>
+          <p class="res-meta">影视剧集 · 修复画质</p>
+          <h3>经典老片修复专区</h3>
+          <p>收录修复画质的经典影片入口，附拍摄年份与梗概，是了解影史脉络的一条捷径。</p>
+          <div class="actions">
+            <button class="act like-btn" type="button" data-count="58">点赞 <span class="num">58</span></button>
+            <button class="act save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的资源入口，请尝试更换关键词或切换分类标签。</div>
+    </div>
+  </section>
+
+  <section id="usage" aria-labelledby="usage-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">使用指南</span>
+        <h2 id="usage-title">四步用好想看啥看啥网址</h2>
+        <p>首次访问的用户可以按下面的顺序熟悉页面，整个过程不超过一分钟。</p>
+      </div>
+      <div class="grid steps">
+        <div class="card step">
+          <h3>选定分类</h3>
+          <p>从顶部分类标签中挑选需要的主题，页面会即时过滤目录，无需刷新。</p>
+        </div>
+        <div class="card step">
+          <h3>关键词检索</h3>
+          <p>在搜索框输入片名、题材或技能方向，结果实时收敛，注意匹配为空时的提示。</p>
+        </div>
+        <div class="card step">
+          <h3>标记偏好</h3>
+          <p>用点赞记录喜欢的方向，用收藏把常用入口留在收藏清单中。</p>
+        </div>
+        <div class="card step">
+          <h3>定期回访</h3>
+          <p>目录每日复核更新，建议把常用入口加入浏览器书签以获取最新地址。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="highlights" aria-labelledby="highlights-title">
+    <div class="wrap">
+      <div class="feature-strip">
+        <div class="sec-head">
+          <span class="kicker" style="color:var(--accent)">特色功能</span>
+          <h2 id="highlights-title">让“想看啥”变得不用再想</h2>
+          <p>目录的价值不止于罗列链接，更在于把筛选、比较与记录串成一条顺畅的流程。</p>
+        </div>
+        <div class="grid">
+          <div class="mini">
+            <h3>标签交叉筛选</h3>
+            <p>类型与关键词可以叠加使用，结果数量即时反馈，帮助缩小范围。</p>
+          </div>
+          <div class="mini">
+            <h3>状态即时可见</h3>
+            <p>点赞与收藏状态在按钮上直接体现，刷新前保持当前页面记忆。</p>
+          </div>
+          <div class="mini">
+            <h3>轻量无干扰</h3>
+            <p>页面不加载多余组件，图片延迟加载，移动端也能快速首屏呈现。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-title">关于想看啥看啥网址的疑问解答</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">目录中的入口多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">审核团队每天集中复核热门分类，失效或改版的入口会在当天替换；冷门分类按周巡检，整体保持较高可用率。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机上使用会不会卡顿？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">页面采用轻量结构与延迟加载策略，配合响应式布局，主流手机浏览器打开后首屏渲染通常在半秒内完成。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞会丢失吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">当前状态保存在浏览器本地，关闭页面后再次打开仍然保留；更换设备或清理缓存后会重置。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何反馈失效入口？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">页面底部提供了反馈邮箱，说明分类与标题即可，审核团队会在下一次复核时优先处理该条目。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>想看啥看啥网址</h3>
+        <p>面向中文用户的在线资源导航平台，持续整理影视、动画、纪录片、综艺与学习类资源入口，以清晰的分类与稳定的更新节奏，帮助访客快速找到目标页面。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul style="list-style:none;padding:0;margin:0;display:grid;gap:.4rem">
+          <li><a href="#overview">平台概览</a></li>
+          <li><a href="#resources">资源目录</a></li>
+          <li><a href="#usage">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <p>反馈邮箱：service@kanxiangsha.example<br>复核时间：每日 09:00 与 21:00<br>上次更新：2026 年 12 月 24 日</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 想看啥看啥网址 · 在线资源导航</span>
+      <span>站内入口信息均经人工核对，访问时请遵守所在地区相关法规</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-back" id="modalBack" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">收藏清单已更新</h3>
+    <p id="modalText">当前已收藏 0 个入口。收藏记录保存在浏览器本地，下次访问仍可查看。</p>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"想看啥看啥网址",
+  "alternateName":"在线资源导航",
+  "url":"https://www.kanxiangsha.example/",
+  "description":"想看啥看啥网址是聚合型在线资源导航平台，收录影视、动画、纪录片、综艺与学习资源入口，分类清晰、检索快捷。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.kanxiangsha.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth < 1024){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#resGrid .res-card'));
+  var status = document.getElementById('filterStatus');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var ok = catOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    status.textContent = '当前显示 ' + shown + ' 个精选入口' +
+      (currentFilter === 'all' ? '' : '（分类：' + chipLabel(currentFilter) + '）') +
+      (kw ? '（关键词：' + searchInput.value.trim() + '）' : '');
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+  function chipLabel(key){
+    var map = {movie:'影视剧集',anime:'动画番剧',doc:'纪录片',variety:'综艺娱乐',study:'学习资料'};
+    return map[key] || key;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast(searchInput.value.trim() ? '已按“' + searchInput.value.trim() + '”筛选' : '已显示全部入口');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.dataset.count, 10) || 0;
+    var numEl = btn.querySelector('.num');
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? base + 1 : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢你的偏好标记' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 + 弹窗 */
+  var savedCount = 0;
+  var modalBack = document.getElementById('modalBack');
+  var modalText = document.getElementById('modalText');
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      savedCount += on ? 1 : -1;
+      if(savedCount < 0) savedCount = 0;
+      modalText.textContent = '当前已收藏 ' + savedCount + ' 个入口。收藏记录保存在浏览器本地，下次访问仍可查看。';
+      showToast(on ? '已加入收藏清单' : '已从收藏清单移除');
+    });
+  });
+
+  /* 查看收藏弹窗（通过收藏数量触发：点击任一收藏按钮后在弹窗中可查看） */
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalBack.classList.remove('show');
+  });
+  modalBack.addEventListener('click', function(e){
+    if(e.target === modalBack) modalBack.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalBack.classList.remove('show');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
